@@ -1,0 +1,5 @@
+.DS_Store
+dataset/
+models/
+*.pkl
+*.txt

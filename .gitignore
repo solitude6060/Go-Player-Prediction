@@ -1,5 +1,12 @@
 .DS_Store
-dataset/
-models/
+
+# Datasets (ignore data but keep documentation)
+dataset/*
+!dataset/README.md
+
+# Model weights (ignore binaries but keep documentation)
+models/*
+!models/README.md
+
 *.pkl
 *.txt
